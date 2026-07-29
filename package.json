@@ -1,0 +1,32 @@
+{
+  "name": "aether-bot",
+  "version": "1.0.0",
+  "description": "AetherBot - Bot Discord de modération complet inspiré de Zeppelin.gg",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "moderation",
+    "automod"
+  ],
+  "author": "AetherBot",
+  "license": "MIT",
+  "dependencies": {
+    "cron": "^3.1.6",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "ms": "^2.1.3",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
